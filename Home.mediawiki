@@ -1,4 +1,4 @@
-These are the parameters of /etc/parmeters.conf. ''Original comments from Parrot are shown in italic'' and community comments/explainations, where available, are shown below the default value.
+These are the parameters of /etc/parmeters.conf. Original comments from Parrot ''are shown in italic'' and community comments/explainations, where available, are shown below the default value.
 
 __TOC__
 
