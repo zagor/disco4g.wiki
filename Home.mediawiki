@@ -1,4 +1,4 @@
-These are all the parameters of /etc/parmeters.conf, with original ''Parrot comments'' and community comments/explainations where available.
+These are the parameters of /etc/parmeters.conf. ''Original comments from Parrot are shown in italic'' and community comments/explainations, where available, are shown below the default value.
 
 __TOC__
 
@@ -28,7 +28,7 @@ Default: 5
 Default: 5.0
 
 === GLOBAL_MIN_INFLIGHT_AIRSPEED ===
-'''"Airspeed under which the aircraft is not considered in flight"'''
+''"Airspeed under which the aircraft is not considered in flight"''
 
 Default: 2.0
 
@@ -87,7 +87,7 @@ Default: 9.5
 Default: 10.1
 
 === ACC_HORIZONTALITY_TEST ===
-'''"The actual value of accHorizontalityTest will be ACC_HORIZONTALITY_TEST * DEG_TO_RAD * GRAVITY"'''
+''"The actual value of accHorizontalityTest will be ACC_HORIZONTALITY_TEST * DEG_TO_RAD * GRAVITY"''
 
 Default: 30.0
 
@@ -110,7 +110,7 @@ Default: true
 Default: true
 
 === IMU_CONSECUTIVE_STABLE_DETECTION_THRESHOLD ===
-Default: 100 '''(0.5 * GLOBAL_FMS_FREQ)'''
+Default: 100 ''(0.5 * GLOBAL_FMS_FREQ)''
 
 === IMU_GYRO_STABLE_THRESHOLD ===
 Default: 0.03
@@ -134,7 +134,7 @@ Default: 22.9274
 Default: 10.0
 
 
-== PRESSURE ==
+== Pressure ==
 
 === BARO_FILTER_CO_HZ ===
 Default: 0.6
@@ -200,22 +200,22 @@ Default: -2.0
 Default: 64.0
 
 === NOISE_MAGNETO_MEASUREMENT ===
-Default: 20.0 '''"mG"'''
+Default: 20.0 ''"mG"''
 
 === NOISE_PROCESS_MAG ===
-Default: 0.1 '''"mG"'''
+Default: 0.1 ''"mG"''
 
 === NOISE_PROCESS_MAG_BIAS ===
-Default: 0.00001 '''"mG"'''
+Default: 0.00001 ''"mG"''
 
 === MAGNETO_ESTIMATOR_INIT_COV ===
-Default: 100.0 '''"mG"'''
+Default: 100.0 ''"mG"''
 
 === THRESHOLD_MAG_BIAS_COV ===
-Default: 0.6 '''"mG"'''
+Default: 0.6 ''"mG"''
 
 === THRESHOLD_MAG_MEASUREMENT_COV ===
-Default: 0.1 '''"mG"'''
+Default: 0.1 ''"mG"''
 
 
 == GPS ==
@@ -230,8 +230,8 @@ Default: 10
 Default: 5.0
 
 
-== WORKING-AREA ==
-'''"The distance beyond the security distance at which the plane starts to land.'''"
+== Working area ==
+''"The distance beyond the security distance at which the plane starts to land.''"
 
 === WORKING_AREA_RADIUS_MARGIN ===
 Default: 100.0
@@ -405,7 +405,7 @@ Default: 0.5
 Default: 30.0
 
 === START_THRESHOLD_ALTITUDE ===
-'''"The altitude to which the aircraft climbs quickly after take-off."'''
+''"The altitude to which the aircraft climbs quickly after take-off."''
 
 Default: 50.0
 
@@ -431,12 +431,12 @@ Default: 10.0
 Default: 0.5
 
 === NAV_DEFAULT_MAX_TURNRATE ===
-'''"Maximum turnrate allowed to be used by navigation controller"'''
+''"Maximum turnrate allowed to be used by navigation controller"''
 
 Default: 35.0
 
 === NAV_CIRCLE_FAR_DISTANCE ===
-'''"Distance from the home waypoint's circle beyond which the plane is considered far"'''
+''"Distance from the home waypoint's circle beyond which the plane is considered far"''
 
 Default: 30.0
 
@@ -444,62 +444,62 @@ Default: 30.0
 Default: 15.0
 
 === NAV_WPT_CIRCLE_REACHED_MARGIN ===
-'''"Approach angle to the line, if it is still further away than NAV_LINE_FOLLOW_TAU."'''
+''"Approach angle to the line, if it is still further away than NAV_LINE_FOLLOW_TAU."''
 
 Default: 10.0
 
 === NAV_WPT_MAXIMUM_COURSE_ERROR_MARGIN_FOR_CIRCLE_TRANSITION ===
-'''"The max. course difference between aircraft's course and the course nedded to go to the next CIRCLE or LINE waypoint, starting from a CIRCLE waypoint. In [deg]."'''
+''"The max. course difference between aircraft's course and the course nedded to go to the next CIRCLE or LINE waypoint, starting from a CIRCLE waypoint. In [deg]."''
 
 Default: 10.0
 
 === NAV_WPT_DEFAULT_AIRSPEED_ERROR_MARGIN ===
-'''"The default precision to have for the airspeed at a waypoint in [m/s]"'''
+''"The default precision to have for the airspeed at a waypoint in [m/s]"''
 
 Default: 5.0
 
 === NAV_WPT_DEFAULT_ALTITUDE_ERROR_MARGIN ===
-'''"The default precision to have for the altitude at a waypoint in [m]"'''
+''"The default precision to have for the altitude at a waypoint in [m]"''
 
 Default: 5.0
 
 === NAV_WPT_DEFAULT_COURSE_ERROR_MARGIN ===
-'''"The default precision to have for the course at a waypoint in [deg]"'''
+''"The default precision to have for the course at a waypoint in [deg]"''
 
 Default: 15.0
 
 === NAV_WPT_DEFAULT_LINE_MARGIN ===
-'''"The default precision to be on the line of a line waypoint."'''
+''"The default precision to be on the line of a line waypoint."''
 
 Default: 5.0
 
 === NAV_WPT_CIRCLE_REACHED_MARGIN ===
-'''"The precision to have when on a CIRCLE waypoint, distance from ideal radius [m]"'''
+''"The precision to have when on a CIRCLE waypoint, distance from ideal radius [m]"''
 
 Default: 10.0
 
 === NAV_WPT_CIRCLE_WAYPOINT_TRANSITION_ANTICIPATION_ANGLE ===
-'''"The angle to anticipate the waypoint transition between circles."'''
+''"The angle to anticipate the waypoint transition between circles."''
 
 Default: 15.0
 
 === NAV_WPT_CIRCLE_FAR_DISTANCE ===
-'''"Distance from the home waypoint's circle beyond which the plane is considered far."'''
+''"Distance from the home waypoint's circle beyond which the plane is considered far."''
 
 Default: 30.0
 
 === NAV_WPT_LINE_PID_KP ===
-'''"The pid parameters"'''
+''"The pid parameters"''
 
 Default: -0.0076
 
 === NAV_WPT_LINE_PID_KI ===
-'''"The pid parameters"'''
+''"The pid parameters"''
 
 Default: -0.0035
 
 === NAV_WPT_LINE_PID_KD ===
-'''"The pid parameters"'''
+''"The pid parameters"''
 
 Default: 0.0
 
@@ -513,7 +513,7 @@ Default: 39.0
 Default: 17.0
 
 === NAV_DEFAULT_RADIUS ===
-'''"Default radius for normal waypoints."'''
+''"Default radius for normal waypoints."''
 
 Default: 30.0
 
@@ -521,7 +521,7 @@ Default: 30.0
 Default: 12.0
 
 === NAV_DEFAULT_ALTITUDE ===
-'''"Default height above ground for normal waypoints."'''
+''"Default height above ground for normal waypoints."''
 
 Default: 50.0
 
@@ -564,17 +564,17 @@ Default: MISSION_END_BEHAVIOR_GO_LANDING
 == Home ==
 
 === HOME_WAYPOINT_AIRSPEED ===
-'''"Default airspeed for the home waypoint."'''
+''"Default airspeed for the home waypoint."''
 
 Default: NAV_DEFAULT_AIRSPEED
 
 === HOME_WAYPOINT_ALTITUDE ===
-'''"Default height above ground for the home waypoint."'''
+''"Default height above ground for the home waypoint."''
 
 Default: NAV_DEFAULT_ALTITUDE
 
 === HOME_WAYPOINT_RADIUS ===
-'''"Default radius for normal waypoints."'''
+''"Default radius for normal waypoints."''
 
 Default: NAV_DEFAULT_RADIUS
 
@@ -582,17 +582,17 @@ Default: NAV_DEFAULT_RADIUS
 == Landing ==
 
 === LANDING_WAYPOINT_AIRSPEED ===
-'''"Default airspeed for the landing waypoint."'''
+''"Default airspeed for the landing waypoint."''
 
 Default: NAV_DEFAULT_AIRSPEED
 
 === LANDING_WAYPOINT_ALTITUDE ===
-'''"Default height above ground for the landing waypoint."'''
+''"Default height above ground for the landing waypoint."''
 
 Default: NAV_DEFAULT_ALTITUDE
 
 === LANDING_WAYPOINT_RADIUS ===
-'''"Default radius for normal waypoints."'''
+''"Default radius for normal waypoints."''
 
 Default: NAV_DEFAULT_RADIUS
 
@@ -613,32 +613,32 @@ Default: LANDING_TYPE_CIRCLE
 == Circular landing ==
 
 === CLDG_DEFAULT_LANDING_RADIUS ===
-'''"The default radius for the landing."'''
+''"The default radius for the landing."''
 
 Default: 30.0
 
 === CLDG_DEFAULT_LANDING_HEIGHT ===
-'''"The default altitude for the landing."'''
+''"The default altitude for the landing."''
 
 Default: 50.0
 
 === CLDG_DEFAULT_LANDING_SPEED ===
-'''"The default speed for the landing."'''
+''"The default speed for the landing."''
 
 Default: 10.0
 
 === CLDG_DEFAULT_APPROACH_HEIGHT ===
-'''"The default approach height"'''
+''"The default approach height"''
 
 Default: 25.0
 
 === CLDG_MINIMAL_APPROACH_HEIGHT ===
-'''"The minimal approach height"'''
+''"The minimal approach height"''
 
 Default: 15.0
 
 === CLDG_DEFAULT_LANDING_SLOPE ===
-'''"The angle per step."'''
+''"The angle per step."''
 
 Default: 10.0
 
@@ -676,7 +676,7 @@ Default: 1.6
 Default: 0.318
 
 === LLDG_APPROACH_HEIGHT ===
-'''"The approach height for the landing."'''
+''"The approach height for the landing."''
 
 Default: 50.0
 
@@ -765,28 +765,28 @@ Default: -0.3
 Default: 10.0
 
 === PARAM_ALTITUDE_ABOVE_TAKE_OFF ===
-'''"Altitude above take-off point."'''
+''"Altitude above take-off point."''
 
 Default: 0
 
 Constant used in LLDG_INIT_LANDING_ALTITUDE_REF
 
 === PARAM_ALTITUDE_WGS84 ===
-'''"Altitude above WGS-84 elipsoid."'''
+''"Altitude above WGS-84 elipsoid."''
 
 Default: 1
 
 Constant used in LLDG_INIT_LANDING_ALTITUDE_REF
 
 === PARAM_ALTITUDE_AMSL ===
-'''"Altitude above mean sea level."'''
+''"Altitude above mean sea level."''
 
 Default: 2
 
 Constant used in LLDG_INIT_LANDING_ALTITUDE_REF
 
 === PARAM_ALTITUDE_AGL ===
-'''" Altitude above ground level."'''
+''" Altitude above ground level."''
 
 Default: 3
 
@@ -820,27 +820,27 @@ Default: 90.0
 == Landing slope ==
 
 === LDGS_TOUCHDOWN_SLOPE ===
-'''"The expected slope during touch-down."'''
+''"The expected slope during touch-down."''
 
 Default: 30.0
 
 === LDGS_FLARE_HEIGHT_NO_OPTIC_FLOW ===
-'''"The height to aim when optic-flow is not available."'''
+''"The height to aim when optic-flow is not available."''
 
 Default: 3.0
 
 === LDGS_FLARE_HEIGHT_OPTIC_FLOW ===
-'''"The height to aim when optic-flow is available."'''
+''"The height to aim when optic-flow is available."''
 
 Default: 3.0
 
 === LDGS_MIN_TERRAIN_MEASUREMENTS ===
-'''"The minimum number of measurements to consider the terrain recording as valid."'''
+''"The minimum number of measurements to consider the terrain recording as valid."''
 
 Default: 10
 
 === LDGS_APPROACH_PATH_HEIGHT ===
-'''"The semi height of the approach path"'''
+''"The semi height of the approach path"''
 
 Default: 10.0
 
@@ -995,17 +995,17 @@ Default: 20.0
 == Ground avoidance ==
 
 === GA_WARNING_NB_THRESHOLD ===
-'''"The number of loops before triggering a warning.  This value make an hysteresis to avoid switching too often."'''
+''"The number of loops before triggering a warning.  This value make an hysteresis to avoid switching too often."''
 
 Default: 20
 
 === GA_MAX_NUMBER_OF_ROTATIONS ===
-'''"The maximum number of rotations."'''
+''"The maximum number of rotations."''
 
 Default: 5.0
 
 === GA_WAYPOINT_RADIUS ===
-'''"The radius of the hold waypoint."'''
+''"The radius of the hold waypoint."''
 
 Default: 30.0
 
@@ -1073,42 +1073,42 @@ Default: true
 Default: true
 
 === SAFETY_LOW_BATTERY_VOLTAGE ===
-'''"Battery voltage below which a warning is emitted."'''
+''"Battery voltage below which a warning is emitted."''
 
 Default: 9.8
 
 === SAFETY_CRITICAL_BATTERY_VOLTAGE ===
-'''"Battery voltage below which a critical failure is reported."'''
+''"Battery voltage below which a critical failure is reported."''
 
 Default: 9.6
 
 === SAFETY_UNCRITICAL_BATTERY_VOLTAGE ===
-'''"Battery voltage above which a EMPTY BAT failure is cancelled"'''
+''"Battery voltage above which a EMPTY BAT failure is cancelled"''
 
 Default: 10.3
 
 === SAFETY_LOW_BATTERY_PERCENT ===
-'''"Battery voltage below which a warning is emitted."'''
+''"Battery voltage below which a warning is emitted."''
 
 Default: 10
 
 === SAFETY_CRITICAL_BATTERY_PERCENT ===
-'''"Battery voltage below which a critical alert is emitted."'''
+''"Battery voltage below which a critical alert is emitted."''
 
 Default: 0
 
 === SAFETY_MARGIN_TO_CEILING ===
-'''"The minimum distance that the path should have from the ceiling."'''
+''"The minimum distance that the path should have from the ceiling."''
 
 Default: 10.0
 
 === SAFETY_STRONG_WIND_FILTER_CO_HZ ===
-'''"Fc for strong wind LPF"'''
+''"Fc for strong wind LPF"''
 
 Default: 0.8
 
 === SAFETY_MAX_WIND_SPEED ===
-'''"Max allowed wind speed"'''
+''"Max allowed wind speed"''
 
 Default: 18.0
 
@@ -1272,12 +1272,12 @@ Default: 15.0
 == Optimal airspeed ==
 
 === OPTIMAL_AIRSPEED_ANGLE_THRESHOLD ===
-'''"The cone on which we search the maximal relative speed in deg."'''
+''"The cone on which we search the maximal relative speed in deg."''
 
 Default: 30.0
 
 === OPTIMAL_AIRSPEED_TIME_DELAY ===
-'''"The time delay to use when using the turn rate controller."'''
+''"The time delay to use when using the turn rate controller."''
 
 Default: 2.0
 
@@ -1294,17 +1294,17 @@ Default: 25.0
 == IAS ==
 
 === IAS_RHO ===
-'''"Air density."'''
+''"Air density."''
 
 Default: 1.225
 
 === IAS_MIN_AIRSPEED ===
-'''"Minimal raw airspeed below which we convert to zero indicated airspeed."'''
+''"Minimal raw airspeed below which we convert to zero indicated airspeed."''
 
 Default: 1.5
 
 === IAS_MIN_CALIBRATED_AIRSPEED ===
-'''"Minimal calibrated airspeed above which we use the pitot calibration. Beyond this speed we map linearly such as to intersect IAS_MIN_AIRSPEED."'''
+''"Minimal calibrated airspeed above which we use the pitot calibration. Beyond this speed we map linearly such as to intersect IAS_MIN_AIRSPEED."''
 
 Default: 7.0
 
@@ -1432,7 +1432,7 @@ Default: 0.35
 Default: -10.0
 
 === FC_PITCH_TO_THRUST_CMD_COEFF ===
-Default: 0.0142857 '''"(1.0 / 70.0)"'''
+Default: 0.0142857 ''"(1.0 / 70.0)"''
 
 === FC_MINIMAL_THRUST_CMD_THRESHOLD ===
 Default: 0.1
