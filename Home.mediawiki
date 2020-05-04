@@ -1,0 +1,1799 @@
+__TOC__
+
+=== M_PI_4 ===
+Default: 0.7853981633974483
+
+π / 4
+
+== Global ==
+
+=== GLOBAL_FMS_FREQ ===
+Default: 200.0
+
+=== GLOBAL_LED_SLOW_BLINKING_PERIOD ===
+Default: 0.5
+
+=== GLOBAL_LED_FAST_BLINKING_PERIOD ===
+Default: 0.2
+
+=== GLOBAL_LED_FAST_BLINKING_TIME ===
+Default: 3.0
+
+=== GLOBAL_FIFO_SIZE ===
+Default: 5
+
+=== GLOBAL_MIN_GROUNDSPEED ===
+Default: 5.0
+
+=== GLOBAL_MIN_INFLIGHT_AIRSPEED ===
+'''"Airspeed under which the aircraft is not considered in flight"'''
+
+Default: 2.0
+
+=== GLOBAL_MAX_INFLIGHT_AIRSPEED ===
+Default: 20.0
+
+=== GLOBAL_CPU_LOAD_UPDATE_PERIOD_USEC ===
+Default: 2000000
+
+=== RADIO_MODE_AUTO ===
+Default: 0
+
+=== RADIO_MODE_EASY_MANUAL ===
+Default: 1
+
+=== RADIO_MODE_MANUAL ===
+Default: 2
+
+=== RC_MODE ===
+Default: RADIO_MODE_AUTO
+
+== BATTERY ==
+
+=== BATTERY_FILTER_CO_HZ ===
+Default: 1.0
+
+=== VBAT_MIN ===
+Default: 9.7
+
+=== VBAT_LOW ===
+Default: 9.8
+
+=== VBAT_SHUTDOWN ===
+Default: 9.0
+
+=== BATTERY_PERCENTAGE_TABLE_LENGTH ===
+Default: 15
+
+=== BATTERY_PERCENTAGE_TABLE_VOLTAGE ===
+Default: 9.5, 11.04, 11.11, 11.21, 11.3, 11.4, 11.6, 11.9, 12.02, 12.11, 12.19, 12.26, 12.35, 12.45, 12.5
+
+=== BATTERY_PERCENTAGE_TABLE_PERCENTAGE ===
+Default: 0, 5, 10, 15, 25, 45, 55, 79, 84, 88, 91, 94, 96, 98, 100
+
+== Acceleration ==
+
+=== IMU_FILTER_ACC_CO_HZ ===
+Default: 30.0
+
+=== IMU_LOW_ACC_THRESHOLD_MIN ===
+Default: 9.5
+
+=== IMU_LOW_ACC_THRESHOLD_MAX ===
+Default: 10.1
+
+=== ACC_HORIZONTALITY_TEST ===
+'''"The actual value of accHorizontalityTest will be ACC_HORIZONTALITY_TEST * DEG_TO_RAD * GRAVITY"'''
+
+Default: 30.0
+
+== IMU ==
+
+=== IMU_FILTER_GYRO_CO_HZ ===
+Default: 30.0
+
+=== IMU_FILTER_VAR_ERROR_CO_HZ ===
+Default: 1.6
+
+=== IMU_ENABLE_BIAIS_FOR_GYRO ===
+Default: true
+
+=== IMU_ENABLE_AIRSPEED_CENT_FORCE_COMP ===
+Default: true
+
+=== IMU_ENABLE_COMPUTED_MEASUREMENT_ERROR ===
+Default: true
+
+=== IMU_CONSECUTIVE_STABLE_DETECTION_THRESHOLD ===
+'''"0.5 * GLOBAL_FMS_FREQ"'''
+
+Default: 100
+
+=== IMU_GYRO_STABLE_THRESHOLD ===
+Default: 0.03
+
+== PITOT ==
+
+=== PITOT_FILTER_AIR_ACCELERATION_CO_HZ ===
+Default: 0.8
+
+=== PITOT_FILTER_OFFSET_CO_HZ ===
+Default: 0.3165
+
+=== PITOT_CALIBRATION_GAIN ===
+Default: 0.9306
+
+=== PITOT_CALIBRATION_OFFSET ===
+Default: 22.9274
+
+=== PITOT_FILTER_DYN_PRESSURE_CO_HZ ===
+Default: 10.0
+
+== PRESSURE ==
+
+=== BARO_FILTER_CO_HZ ===
+Default: 0.6
+
+=== BARO_GLITCH_LIMITER ===
+Default: 100.0
+
+== ULTRA-SOUND ==
+
+=== US_TRANSIT_LOW_TO_HIGH ===
+Default: 1.5
+
+=== US_TRANSIT_HIGH_TO_LOW ===
+Default: 0.75
+
+=== US_TRANSIT_COUNT ===
+Default: 50
+
+=== ULTRASOUND_CMD_NO_CMD ===
+Default: 0
+
+=== ULTRASOUND_CMD_SET_MODE ===
+Default: 1
+
+=== ULTRASOUND_CMD_SET_NB_PULSES ===
+Default: 2
+
+=== ULTRASOUND_CMD_SET_VOLTAGE_MODE ===
+Default: 4
+
+=== ULTRASOUND_CMD_SET_NB_PULSES_AND_TENSION_MODE ===
+Default: 6
+
+=== ULTRASOUND_CMD_SET_FREQUENCY ===
+Default: 8
+
+=== ULTRASOUND_CMD_START ===
+Default: 16
+
+=== ULTRASOUND_CMD_STOP ===
+Default: 32
+
+=== US_CMD ===
+Default: ULTRASOUND_CMD_SET_MODE
+
+== ALTIMETER ==
+
+=== ALTI_FILTER_CO_HZ ===
+Default: 0.15
+
+== HEADING MAGNETOMETER ==
+
+=== HEADING_FILTER_CO_HZ ===
+Default: 5.5
+
+=== HEADING_MAG_DECLINAISON_DEG ===
+Default: -2.0
+
+=== HEADING_MAG_INCLINAISON_DEG ===
+Default: 64.0
+
+=== NOISE_MAGNETO_MEASUREMENT ===
+'''"mG"'''
+
+Default: 20.0
+
+=== NOISE_PROCESS_MAG ===
+'''"mG"'''
+
+Default: 0.1
+
+=== NOISE_PROCESS_MAG_BIAS ===
+'''"mG"'''
+
+Default: 0.00001
+
+=== MAGNETO_ESTIMATOR_INIT_COV ===
+'''"mG"'''
+
+Default: 100.0
+
+=== THRESHOLD_MAG_BIAS_COV ===
+'''"mG"'''
+
+Default: 0.6
+
+
+=== THRESHOLD_MAG_MEASUREMENT_COV ===
+Default: 0.1 mG
+
+== GPS ==
+
+=== THRESHOLD_POSITION_DEVIATION_ERROR_TO_FIX_GPS ===
+Default: 10
+
+=== THRESHOLD_SPEED_DEVIATION_ERROR_TO_FIX_GPS ===
+Default: 10
+
+=== COURSE_GPS_FILTER_CO_HZ ===
+Default: 5.0
+
+==  WORKING-AREA ==
+'''"The distance beyond the security distance at which the plane starts to land.'''"
+
+=== WORKING_AREA_RADIUS_MARGIN ===
+Default: 100.0
+
+=== WORKING_AREA_CEILING ===
+Default: 150.0
+
+=== WORKING_AREA_CEILING_MARGIN ===
+Default: 10.0
+
+== PREFLIGHT ==
+
+=== PREFLIGHT_BATTERY_LOW_LEVEL ===
+Default: 10
+
+=== PREFLIGHT_MAX_ALLOWABLE_ATTITUDE_ANGLE ===
+Default: 10.0
+
+=== PREFLIGHT_MAX_ACC_X ===
+Default: 2.5
+
+=== PREFLIGHT_MAX_ACC_Y ===
+Default: 2.5
+
+=== PREFLIGHT_MIN_ACC_Z ===
+Default: 9.0
+
+=== PREFLIGHT_MAX_ACC_Z ===
+Default: 10.6
+
+=== PREFLIGHT_MAX_ALLOWABLE_AIRSPEED ===
+Default: 2.0
+
+=== PREFLIGHT_MAX_ALLOWABLE_HEIGHT ===
+Default: 10.0
+
+=== PREFLIGHT_MAX_ALLOWABLE_ALTITUDE_SIGMA ===
+Default: 4.0
+
+=== PREFLIGHT_SERVO_TEST_TIME ===
+Default: 0.8
+
+=== PREFLIGHT_CONVENIENT_GPS_SAT_NB ===
+Default: 7
+
+== SHAKE ==
+
+=== SHAKE_ACC_THRESHOLD ===
+Default: 70.0
+
+=== SHAKE_INIT_LAST_MOTION_TIME_SEC ===
+Default: -5.0
+
+=== SHAKE_RESET_TIME_SEC_THRESHOLD ===
+Default: 0.5
+
+=== SHAKE_LAST_SHAKE_TIME_SEC_THRESHOLD ===
+Default: 1.0
+
+=== SHAKE_LAST_MOTION_TIME_SEC_THRESHOLD ===
+Default: 0.1
+
+=== SHAKE_NB_MOTION_THRESHOLD ===
+Default: 6
+
+=== SHAKE_ACC_FILTER_CO_HZ ===
+Default: 1.6
+
+== FLYING-LANDED ==
+
+=== FL_VERTICAL_SPEED_BARO_THRESHOLD ===
+Default: 2.0
+
+=== FL_HEIGHT_BARO_THRESHOLD ===
+Default: 10.0
+
+=== FL_SPEED3D_THRESHOLD ===
+Default: 2.0
+
+=== FL_CMD_THRUST_THRESHOLD ===
+Default: 0.8
+
+=== FL_TIME_SINCE_LANDED_THRESHOLD ===
+Default: 0.5
+
+== TAKE-OFF ==
+
+=== TAKEOFF_USER_PITCH_MIN ===
+Default: 15.0
+
+=== TAKEOFF_USER_PITCH_MAX ===
+Default: 25.0
+
+=== TAKEOFF_USER_ROLL_MIN ===
+Default: -10.0
+
+=== TAKEOFF_USER_ROLL_MAX ===
+Default: 10.0
+
+=== TAKEOFF_TRANSITION_ALTITUDE ===
+Default: 50.0
+
+=== TAKEOFF_TRACKING_HEADING ===
+Default: false
+
+=== TAKEOFF_HEADING ===
+Default: 190.0
+
+=== TAKEOFF_HEADING_WAYPOINT_DISTANCE ===
+Default: 100.0
+
+=== TAKEOFF_ALLOWED ===
+Default: false
+
+=== TAKEOFF_ALLOWED_TIME_SEC_THRESHOLD ===
+Default: 300.0
+
+=== TAKEOFF_REACH_MIN_SPD_GOAL_PITCH_OFFSET ===
+Default: 10.0
+
+=== TAKEOFF_REACH_MIN_SPD_GOAL_PITCH_RANGE ===
+Default: 20.0
+
+=== TAKEOFF_REACH_MIN_SPD_AIRSPEED_RANGE ===
+Default: 7.0
+
+=== TAKEOFF_BEST_ANGLE_GOAL_PITCH ===
+Default: 30.0
+
+=== TAKEOFF_BEST_ANGLE_TRANSIT_ALT_MARGIN ===
+Default: 5.0
+
+=== TAKEOFF_TRANSIT_ALT_MARGIN ===
+Default: 5.0
+
+=== TAKEOFF_TRANSIT_DELTA_ALT ===
+Default: 5.0
+
+=== TAKEOFF_TRANSIT_AIRSPEED_THRESHOLD ===
+Default: 12.0
+
+=== TAKEOFF_ABORT_GOAL_PITCH_GLIDE ===
+Default: 10.0
+
+=== TAKEOFF_ABORT_GOAL_PITCH_CLIMB ===
+Default: 30.0
+
+=== TAKEOFF_BEST_ANGLE_GOAL_PITCH_REDUCED ===
+Default: 20.0
+
+=== TAKEOFF_BEST_ANGLE_GOAL_PITCH_COUNTER ===
+Default: 1000
+
+=== TAKEOFF_START_ALTITUDE ===
+Default: 3.0
+
+
+== START WAYPOINT ==
+
+=== START_MISSION_AFTER_TAKEOFF ===
+Default: true
+
+=== START_CLIMB_THRUST_CMD ===
+Default: 0.5
+
+=== START_TRANSIT_WAYPOINT_RADIUS ===
+Default: 30.0
+
+=== START_THRESHOLD_ALTITUDE ===
+'''"The altitude to which the aircraft climbs quickly after take-off."'''
+
+Default: 50.0
+
+
+== NORMAL_FLIGHT ==
+
+=== NORMAL_LANDING_SPEED ===
+Default: 9.5
+
+=== NORMAL_MIN_GROUNDSPEED ===
+Default: 5.0
+
+=== NORMAL_MAX_AIRSPEED ===
+Default: 20.0
+
+=== NORMAL_LOW_AIRSPEED_GOAL_PITCH_ANGLE ===
+Default: 10.0
+
+
+== NAV ==
+
+=== NAV_DEFAULT_K_COURSE ===
+Default: 0.5
+
+=== NAV_DEFAULT_MAX_TURNRATE ===
+'''"Maximum turnrate allowed to be used by navigation controller"'''
+
+Default: 35.0
+
+=== NAV_CIRCLE_FAR_DISTANCE ===
+'''"Distance from the home waypoint's circle beyond which the plane is considered far"'''
+
+Default: 30.0
+
+=== NAV_LINE_FOLLOW_TAU ===
+Default: 15.0
+
+=== NAV_WPT_CIRCLE_REACHED_MARGIN ===
+'''"Approach angle to the line, if it is still further away than NAV_LINE_FOLLOW_TAU."'''
+
+Default: 10.0
+
+=== NAV_WPT_MAXIMUM_COURSE_ERROR_MARGIN_FOR_CIRCLE_TRANSITION ===
+'''"The max. course difference between aircraft's course and the course nedded to go to the next CIRCLE or LINE waypoint, starting from a CIRCLE waypoint. In [deg]."'''
+
+Default: 10.0
+
+=== NAV_WPT_DEFAULT_AIRSPEED_ERROR_MARGIN ===
+'''"The default precision to have for the airspeed at a waypoint in [m/s]"'''
+
+Default: 5.0
+
+=== NAV_WPT_DEFAULT_ALTITUDE_ERROR_MARGIN ===
+'''"The default precision to have for the altitude at a waypoint in [m]"'''
+
+Default: 5.0
+
+=== NAV_WPT_DEFAULT_COURSE_ERROR_MARGIN ===
+'''"The default precision to have for the course at a waypoint in [deg]"'''
+
+Default: 15.0
+
+=== NAV_WPT_DEFAULT_LINE_MARGIN ===
+'''"The default precision to be on the line of a line waypoint."'''
+
+Default: 5.0
+
+=== NAV_WPT_CIRCLE_REACHED_MARGIN ===
+'''"The precision to have when on a CIRCLE waypoint, distance from ideal radius [m]"'''
+
+Default: 10.0
+
+=== NAV_WPT_CIRCLE_WAYPOINT_TRANSITION_ANTICIPATION_ANGLE ===
+'''"The angle to anticipate the waypoint transition between circles."'''
+
+Default: 15.0
+
+=== NAV_WPT_CIRCLE_FAR_DISTANCE ===
+'''"Distance from the home waypoint's circle beyond which the plane is considered far."'''
+
+Default: 30.0
+
+=== NAV_WPT_LINE_PID_KP ===
+'''"The pid parameters"'''
+
+Default: -0.0076
+
+=== NAV_WPT_LINE_PID_KI ===
+'''"The pid parameters"'''
+
+Default: -0.0035
+
+=== NAV_WPT_LINE_PID_KD ===
+'''"The pid parameters"'''
+
+Default: 0.0
+
+=== NAV_WPT_LINE_ENTRY_ANGLE ===
+Default: M_PI_4
+
+=== NAV_WPT_LINE_LPF_CO_HZ ===
+Default: 39.0
+
+=== NAV_WPT_LINE_LPF_AWR ===
+Default: 17.0
+
+=== NAV_DEFAULT_RADIUS ===
+'''"Default radius for normal waypoints."'''
+
+Default: 30.0
+
+=== NAV_DEFAULT_AIRSPEED ===
+Default: 12.0
+
+=== NAV_DEFAULT_ALTITUDE ===
+'''"Default height above ground for normal waypoints."'''
+
+Default: 50.0
+
+=== NAV_DEFAULT_TURN_DIRECTION_CLOCKWISE ===
+Default: false
+
+=== NAV_DEFAULT_DESIRED_HEIGHT ===
+Default: 50.0
+
+=== NAV_COURSE_DIFF_COEFF_PI ===
+Default: 0.75
+
+=== NAV_DIST_TO_WPT_THRESHOLD ===
+Default: 50.0
+
+=== MISSION_END_BEHAVIOR_GO_HOME ===
+Default: 0
+
+=== MISSION_END_BEHAVIOR_LOOP ===
+Default: 1
+
+=== MISSION_END_BEHAVIOR_GO_START ===
+Default: 2
+
+=== MISSION_END_BEHAVIOR_GO_LANDING ===
+Default: 3
+
+=== MISSION_END_BEHAVIOR ===
+Default: MISSION_END_BEHAVIOR_GO_LANDING
+
+
+== HOME ==
+
+=== HOME_WAYPOINT_AIRSPEED ===
+'''"Default airspeed for the home waypoint."'''
+
+Default: NAV_DEFAULT_AIRSPEED
+
+=== HOME_WAYPOINT_ALTITUDE ===
+'''"Default height above ground for the home waypoint."'''
+
+Default: NAV_DEFAULT_ALTITUDE
+
+=== HOME_WAYPOINT_RADIUS ===
+'''"Default radius for normal waypoints."'''
+
+Default: NAV_DEFAULT_RADIUS
+
+
+== LANDING ==
+
+=== LANDING_WAYPOINT_AIRSPEED ===
+'''"Default airspeed for the landing waypoint."'''
+
+Default: NAV_DEFAULT_AIRSPEED
+
+=== LANDING_WAYPOINT_ALTITUDE ===
+'''"Default height above ground for the landing waypoint."'''
+
+Default: NAV_DEFAULT_ALTITUDE
+
+=== LANDING_WAYPOINT_RADIUS ===
+'''"Default radius for normal waypoints."'''
+
+Default: NAV_DEFAULT_RADIUS
+
+=== LANDING_TYPE_CIRCLE ===
+Default: 0
+
+=== LANDING_TYPE_LINEAR ===
+Default: 1
+
+=== LANDING_TYPE ===
+Default: LANDING_TYPE_CIRCLE
+
+
+== CIRCLE_LANDING ==
+
+=== CLDG_DEFAULT_LANDING_RADIUS ===
+'''"The default radius for the landing."'''
+
+Default: 30.0
+
+=== CLDG_DEFAULT_LANDING_HEIGHT ===
+'''"The default altitude for the landing."'''
+
+Default: 50.0
+
+=== CLDG_DEFAULT_LANDING_SPEED ===
+'''"The default speed for the landing."'''
+
+Default: 10.0
+
+=== CLDG_DEFAULT_APPROACH_HEIGHT ===
+'''"The default approach height"'''
+
+Default: 25.0
+
+=== CLDG_MINIMAL_APPROACH_HEIGHT ===
+'''"The minimal approach height"'''
+
+Default: 15.0
+
+=== CLDG_DEFAULT_LANDING_SLOPE ===
+'''"The angle per step."'''
+
+Default: 10.0
+
+=== CLDG_GO_AROUND_HEIGHT ===
+Default: 30.0
+
+=== CLDG_REMAINING_AIR_DISTANCE_MEAN_SPEED ===
+Default: 12.0
+
+=== CLDG_STEP_SWEEP_ANGLE ===
+Default: 1.0
+
+=== CLDG_ABORT_CLIMB_PITCH_ANGLE ===
+Default: 30.0
+
+=== CLDG_DELTA_HEIGHT_FROM_WPT_TO_STABILIZE ===
+Default: 20.0
+
+=== CLDG_APPROACH_HEIGHT_MARGIN ===
+Default: 10.0
+
+=== CLDG_FINAL_LANDING_MINIMAL_HEIGHT ===
+Default: 10.0
+
+=== CLDG_WAYPOINT_LANDING_MIN_ANGULAR_SWEEP ===
+Default: 540.0
+
+
+== LINEAR_LANDING ==
+
+=== LLDG_TERRAIN_HEIGHT_FILTER_CO_HZ ===
+'''"The default radius for the landing."'''
+
+Default: 1.6
+
+=== LLDG_DESCENT_PID_CO_HZ ===
+Default: 0.318
+
+=== LLDG_APPROACH_HEIGHT ===
+'''"The approach height for the landing."'''
+
+Default: 50.0
+
+=== LLDG_INIT_APPROACH_SPAN ===
+Default: 20.0
+
+=== LLDG_APPROACH_SLOPE_ANGLE ===
+Default: 20.0
+
+=== LLDG_MIN_REQUIRED_DISTANCE ===
+Default: 20.0
+
+=== LLDG_ABORT_CLIMB_PICH_ANGLE ===
+Default: 30.0
+
+=== LLDG_DIST_TO_LANDING_SPOT_THRESHOLD ===
+Default: 150.0
+
+=== LLDG_DIST_TO_TOUCHDOWN_THRESHOLD ===
+Default: -150.0
+
+=== LLDG_REL_TO_PLANE_WIND_HEADING_THRESHOLD ===
+Default: 70.0
+
+=== LLDG_WIND_SPEED_THRESHOLD ===
+Default: 1.5
+
+=== LLDG_INIT_LANDING_ALTITUDE ===
+Default: 2.0
+
+=== LLDG_DEFAULT_GOAL_AIRSPEED ===
+Default: 10.5
+
+
+== FAST_LANDING ==
+
+=== FLDG_DESCENT_MIN_GROUNDSPEED ===
+Default: 5.0
+
+=== FLDG_DESCENT_MAX_GROUNDSPEED ===
+Default: 10.0
+
+=== FLDG_DESCENT_MIN_GOAL_PITCH ===
+Default: -20.0
+
+=== FLDG_DESCENT_MAX_GOAL_PITCH ===
+Default: -10.0
+
+=== FLDG_ALT_2_PITCH_COEFF1 ===
+Default: -10.0
+
+=== FLDG_ALT_2_PITCH_COEFF2 ===
+Default: 25.0
+
+=== FLDG_DESCENT_GOAL_AIRSPEED ===
+Default: 11.0
+
+=== FLDG_BREAK_HEIGHT_INIT ===
+Default: 5.0
+
+=== FLDG_BREAK_COEFF ===
+Default: 5.0
+
+=== FLDG_BREAK_GOAL_PITCH_INIT ===
+Default: -10.0
+
+=== FLDG_BREAK_AIRSPEED_THRESHOLD ===
+Default: 8.0
+
+=== FLDG_TOUCHDOWN_GOAL_ELEVATOR ===
+Default: 0.9
+
+=== FLDG_MAX_DESCENT_PITCH ===
+Default: 10.0
+
+=== FLDG_MIN_DESCENT_PITCH ===
+Default: -5.0
+
+=== FLDG_HEIGHT_THRESHOLD ===
+Default: 4.0
+
+=== FLDG_BREAK_THRUST ===
+Default: -0.3
+
+=== FLDG_FINAL_PITCH ===
+Default: 10.0
+
+
+== The possible reference point for the altitude. ==
+
+=== PARAM_ALTITUDE_ABOVE_TAKE_OFF ===
+'''"Altitude above take-off point."'''
+
+Default: 0
+
+Constant definition used in LLDG_INIT_LANDING_ALTITUDE_REF
+
+=== PARAM_ALTITUDE_WGS84 ===
+'''"Altitude above WGS-84 elipsoid."'''
+
+Default: 1
+
+Constant definition used in LLDG_INIT_LANDING_ALTITUDE_REF
+
+
+=== PARAM_ALTITUDE_AMSL ===
+'''"Altitude above mean sea level."'''
+
+Default: 2
+
+Constant definition used in LLDG_INIT_LANDING_ALTITUDE_REF
+
+=== PARAM_ALTITUDE_AGL ===
+'''" Altitude above ground level."'''
+
+Default: 3
+
+Constant definition used in LLDG_INIT_LANDING_ALTITUDE_REF
+
+=== LLDG_INIT_LANDING_ALTITUDE_REF ===
+Default: PARAM_ALTITUDE_ABOVE_TAKE_OFF
+
+=== LLDG_INIT_APPROACH_RADIUS ===
+Default: 30.0
+
+=== LLDG_INIT_INSERTION_RADIUS ===
+Default: 30.0
+
+=== LLDG_INIT_ABORT_RADIUS ===
+Default: 20.0
+
+=== LLDG_INIT_APPROACH_SLOPE_ANGLE ===
+Default: 20.0
+
+=== LLDG_INIT_GO_AROUND_HEIGHT ===
+Default: 40.0
+
+=== LLDG_INIT_BASE_WPT_MIN_ANGULAR_SWEEP ===
+Default: 90.0
+
+=== LLDG_INIT_OVERHEAD_WPT_MIN_ANGULAR_SWEEP ===
+Default: 90.0
+
+
+== LANDING_SLOPE ==
+
+=== LDGS_TOUCHDOWN_SLOPE ===
+'''"The expected slope during touch-down."'''
+
+Default: 30.0
+
+=== LDGS_FLARE_HEIGHT_NO_OPTIC_FLOW ===
+'''"The height to aim when optic-flow is not available."'''
+
+Default: 3.0
+
+=== LDGS_FLARE_HEIGHT_OPTIC_FLOW ===
+'''"The height to aim when optic-flow is available."'''
+
+Default: 3.0
+
+=== LDGS_MIN_TERRAIN_MEASUREMENTS ===
+'''"The minimum number of measurements to consider the terrain recording as valid."'''
+
+Default: 10
+
+=== LDGS_APPROACH_PATH_HEIGHT ===
+'''"The semi height of the approach path"'''
+
+Default: 10.0
+
+=== LDGS_DELTA_MIN_MAX_FLOW_HEIGHT ===
+Default: 2.0
+
+=== LDGS_INIT_LANDING_HEIGHT ===
+Default: 0.0
+
+=== LDGS_INIT_LANDING_DIRECTION ===
+Default: 0.0
+
+=== LDGS_INIT_APPROACH_HEIGHT ===
+Default: 50.0
+
+=== LDGS_INIT_APPROACH_SPEED ===
+Default: 12.0
+
+=== LDGS_INIT_ENGAGE_DISTANCE ===
+Default: 20.0
+
+=== LDGS_INIT_DESCENT_SPEED ===
+Default: 12.0
+
+=== LDGS_INIT_DESCENT_ANGLE_OF_ATTACK ===
+Default: 10.0
+
+=== LDGS_INIT_LIMITED_PITCH_HEIGHT ===
+Default: 10.0
+
+=== LDGS_INIT_LIMITED_PITCH_MIN ===
+Default: 0.0
+
+=== LDGS_INIT_EN_REV_DESCENT_SLOPE_ANGLE ===
+Default: 20.0
+
+=== LDGS_INIT_EN_REV_FLARE_DISTANCE ===
+Default: 20.0
+
+=== LDGS_INIT_DESCENT_SLOPE_ANGLE ===
+Default: 12.0
+
+=== LDGS_INIT_FLARE_DISTANCE ===
+Default: 20.0
+
+=== LDGS_INIT_FLARE_SPEED ===
+Default: 11.0
+
+=== LDGS_INIT_FLARE_ANGLE_OF_ATTACK ===
+Default: 12.0
+
+=== LDGS_INIT_BREAK_DISTANCE ===
+Default: 15.0
+
+=== LDGS_INIT_BREAK_THRUST ===
+Default: -0.4
+
+=== LDGS_INIT_BREAK_SPEED ===
+Default: 8.5
+
+=== LDGS_INIT_BREAK_PITCH ===
+Default: 15.0
+
+=== LDGS_INIT_TOUCH_DOWN_ELEVATOR ===
+Default: 0.60
+
+=== LDGS_INIT_DESCENT_PID_KP ===
+Default: 2.5
+
+=== LDGS_INIT_DESCENT_PID_KI ===
+Default: 0.4
+
+=== LDGS_INIT_DESCENT_PID_KD ===
+Default: 2.5
+
+=== LDGS_INIT_DESCENT_PID_AWR ===
+Default: 30.0
+
+=== LDGS_INIT_DESCENT_PID_SAT_MIN ===
+Default: -40.0
+
+=== LDGS_INIT_DESCENT_PID_SAT_MAX ===
+Default: 30.0
+
+=== LDGS_INIT_OPTIMIZED_AIR_SLOPE_ANGLE ===
+Default: 10.0
+
+=== LDGS_DESCENT_SPEED_INCREMENT ===
+Default: 0.5
+
+=== LDGS_DESCENT_SLOPE_ANGLE_LOWER_BND ===
+Default: 5.0
+
+=== LDGS_DESCENT_SLOPE_ANGLE_UPPER_BND ===
+Default: 45.0
+
+=== LDGS_NORMAL_TOUCH_WIND_COMP_LOWER_BND ===
+Default: -10.0
+
+=== LDGS_NORMAL_TOUCH_WIND_COMP_UPPER_BND ===
+Default: 30.0
+
+=== LDGS_NORMAL_TOUCH_NO_MOT_COMP_LOWER_BND ===
+Default: -20.0
+
+=== LDGS_NORMAL_TOUCH_NO_MOT_COMP_UPPER_BND ===
+Default: 50.0
+
+=== LDGS_NORMAL_SLOPE_DIST_TOTAL_LOWER_BND ===
+Default: 20.0
+
+=== LDGS_BLIND_TOUCH_WIND_COMP_LOWER_BND ===
+Default: -10.0
+
+=== LDGS_BLIND_TOUCH_WIND_COMP_UPPER_BND ===
+Default: 30.0
+
+=== LDGS_BLIND_TOUCH_NO_MOT_COMP_LOWER_BND ===
+Default: -20.0
+
+=== LDGS_BLIND_TOUCH_NO_MOT_COMP_UPPER_BND ===
+Default: 50.0
+
+=== LDGS_TOUCHDOWN_HEIGHT_AGL_THRESHOLD ===
+Default: 0.5
+
+=== LDGS_BLIND_LANDING_HEIGHT_BARO_THRESHOLD ===
+Default: 40.0
+
+
+== EMERGENCY_FLARE ==
+
+=== EF_HEIGHT ===
+Default: 5.0
+
+=== EF_TIME ===
+Default: 0.6
+
+=== EF_HEIGHT_AGL_LIMIT_FOR_PITCH ===
+Default: 5.0
+
+=== EF_HEIGHT_AGL_LIMIT_FOR_THRUST ===
+Default: 2.0
+
+=== EF_GOAL_AIRSPEED_WHEN_FAR_FROM_GROUND ===
+Default: 8.0
+
+=== EF_TIME_TO_IMPACT ===
+Default: 20.0
+
+
+== GROUND_AVOIDANCE ==
+
+=== GA_WARNING_NB_THRESHOLD ===
+'''"The number of loops before triggering a warning.  This value make an hysteresis to avoid switching too often."'''
+
+Default: 20
+
+=== GA_MAX_NUMBER_OF_ROTATIONS ===
+'''"The maximum number of rotations."'''
+
+Default: 5.0
+
+=== GA_WAYPOINT_RADIUS ===
+'''"The radius of the hold waypoint."'''
+
+Default: 30.0
+
+=== GA_MIN_TIME_FROM_TAKEOFF ===
+Default: 10.0
+
+=== GA_DELTA_HEIGHT_TO_GO_AROUND_HEIGHT ===
+Default: 20.0
+
+=== GA_DELTA_HEIGHT_TO_WAYPOINT ===
+Default: 30.0
+
+=== GA_CLIMB_PITCH_ANGLE ===
+Default: 30.0
+
+
+== FAST_CLIMB ==
+
+=== FASTC_MAX_NUMBER_OF_ROTATIONS ===
+Default: 5.0
+
+=== FASTC_WAYPOINT_RADIUS ===
+Default: 30.0
+
+=== FASTC_DELTA_HEIGHT_TO_GO_AROUND_HEIGHT ===
+Default: 20.0
+
+=== FASTC_DELTA_HEIGHT_TO_WAYPOINT ===
+Default: 30.0
+
+=== FASTC_CLIMB_PITCH_ANGLE ===
+Default: 30.0
+
+
+== FAST_DESCENT ==
+
+=== FASTD_EXIT_HEIGHT_STEP ===
+Default: 30.0
+
+=== FASTD_EXIT_HEIGHT_MIN ===
+Default: 30.0
+
+
+== HOLD ==
+
+=== HOLD_WAYPOINT_RADIUS ===
+Default: 30.0
+
+=== WPT_CIRCLE_CLOCKWISE ===
+Default: 0
+
+=== WPT_CIRCLE_COUNTER_CLOCKWISE ===
+Default: 1
+
+=== HOLD_WAYPOINT_TURN_DIRECTION ===
+Default: WPT_CIRCLE_CLOCKWISE
+
+=== USE_CONFIG_HOLD_WAYPOINT_TURN_DIRECTION ===
+Default: true
+
+
+== SAFETY ==
+
+=== SAFETY_GROUND_PROXIMITY_CHECK_ENABLED ===
+Default: true
+
+=== SAFETY_LOW_BATTERY_VOLTAGE ===
+'''"Battery voltage below which a warning is emitted."'''
+
+Default: 9.8
+
+=== SAFETY_CRITICAL_BATTERY_VOLTAGE ===
+'''"Battery voltage below which a critical failure is reported."'''
+
+Default: 9.6
+
+=== SAFETY_UNCRITICAL_BATTERY_VOLTAGE ===
+'''"Battery voltage above which a EMPTY BAT failure is cancelled"'''
+
+Default: 10.3
+
+=== SAFETY_LOW_BATTERY_PERCENT ===
+'''"Battery voltage below which a warning is emitted."'''
+
+Default: 10
+
+=== SAFETY_CRITICAL_BATTERY_PERCENT ===
+'''"Battery voltage below which a critical alert is emitted."'''
+
+Default: 0
+
+=== SAFETY_MARGIN_TO_CEILING ===
+'''"The minimum distance that the path should have from the ceiling."'''
+
+Default: 10.0
+
+=== SAFETY_STRONG_WIND_FILTER_CO_HZ ===
+'''"Fc for strong wind LPF"'''
+
+Default: 0.8
+
+=== SAFETY_MAX_WIND_SPEED ===
+'''"Max allowed wind speed"'''
+
+Default: 18.0
+
+=== SAFETY_STRONG_WIND_GROUNDSPEED_UPPER_BOUND ===
+Default: 2.0
+
+=== SAFETY_STRONG_WIND_AIRSPEED_LOWER_BOUND ===
+Default: 5.0
+
+=== SAFETY_STRONG_WIND_LPF_OUTPUT_THRESHOLD ===
+Default: 0.8
+
+=== SAFETY_LOSS_OF_FIX_TIME_THRESHOLD ===
+Default: 3.0
+
+=== SAFETY_EMERGENCY_TIME_MAX ===
+Default: 1.0
+
+=== SAFETY_SECURITY_ISSUE_TIME_MAX ===
+Default: 1.0
+
+
+== CRITICAL-ACTION ==
+
+=== CA_GPS_GOAL_AIRSPEED ===
+Default: 10.0
+
+=== CA_GPS_GOAL_TURNRATE ===
+Default: -30.0
+
+
+== EASY-MANUAL ==
+
+=== EASY_INIT_LAST_HEIGHT ===
+Default: 50.0
+
+=== EASY_ENABLE_MANUAL_REVERSE_THRUST ===
+Default: false
+
+=== EASY_DEFAULT_GOAL_AIRSPEED ===
+Default: 13.0
+
+=== EASY_GOAL_AIRSPEED_MAXIMAL_ERROR ===
+Default: 3.0
+
+=== EASY_LIN_RANGE ===
+Default: 6.0
+
+=== EASY_SPEED_CMD ===
+Default: 9.5
+
+=== EASY_ANGLES_CMD_THRESHOLD ===
+Default: 0.09
+
+=== EASY_THROTTLE_CMD_THRESHOLD ===
+Default: 0.1
+
+
+== Fly-by-Wire ==
+
+=== EASY_FBY_INIT_CMD_PITCH ===
+Default: 0.0
+
+=== EASY_FBY_INIT_CMD_ROLL ===
+Default: 0.0
+
+=== EASY_FBY_INIT_CMD_AIRSPEED ===
+Default: 11.0
+
+=== EASY_FBY_MAX_ROLL_RATE ===
+Default: 200.0
+
+=== EASY_FBY_MAX_PITCH_RATE ===
+Default: 150.0
+
+=== EASY_FBY_MAX_AIRSPEED_RATE ===
+Default: 5.0
+
+=== EASY_FBY_MAX_PITCH ===
+Default: 30.0
+
+=== EASY_FBY_MAX_ROLL ===
+Default: 60.0
+
+
+== Full ==
+
+=== EASY_FULL_VSPEED_GAIN ===
+Default: 15.0
+
+=== EASY_FULL_MAX_ROLL ===
+Default: 45.0
+
+
+== Semi auto ==
+
+=== EASY_SEMI_MAX_DELTA_HEIGHT ===
+Default: 10.0
+
+=== EASY_MAX_DELTA_AIRSPEED ===
+Default: 12.5
+
+=== EASY_FULL_MAX_PITCH ===
+Default: 50.0
+
+
+== Immelmann ==
+
+=== IMN_TRANSIT_HEIGHT ===
+Default: 60.0
+
+=== IMN_ELEVATOR ===
+Default: 0.8
+
+=== IMN_GAIN ===
+Default: 20.0
+
+=== IMN_INCREASE_SPEED_GOAL_PITCH ===
+Default: 10.0
+
+=== IMN_AIRSPEED_THRESHOLD_1 ===
+Default: 14.0
+
+=== IMN_AIRSPEED_THRESHOLD_2 ===
+Default: 14.0
+
+=== IMN_PITCH_ANGLE_THRESHOLD_1 ===
+Default: 70.0
+
+=== IMN_PITCH_ANGLE_THRESHOLD_2 ===
+Default: 80.0
+
+=== IMN_PITCH_ANGLE_THRESHOLD_3 ===
+Default: 20.0
+
+=== IMN_PITCH_ANGLE_THRESHOLD_4 ===
+Default: 10.0
+
+=== IMN_PITCH_ANGLE_LIMIT_MIN ===
+Default: 15.0
+
+=== IMN_ROLL_ANGLE_THRESHOLD_1 ===
+Default: 100.0
+
+=== IMN_ROLL_ANGLE_THRESHOLD_2 ===
+Default: 10.0
+
+=== IMN_GOAL_ROLL_FOR_REDUCING_PITCH ===
+Default: 180.0
+
+=== IMN_GOAL_AIRSPEED_FOR_REDUCING_PITCH ===
+Default: 15.0
+
+=== IMN_GOAL_PITCH_FOR_ROLL_BACK ===
+Default: 15.0
+
+=== IMN_GOAL_AIRSPEED_FOR_ROLL_BACK ===
+Default: 15.0
+
+
+== Optimal airspeed ==
+
+=== OPTIMAL_AIRSPEED_ANGLE_THRESHOLD ===
+'''"The cone on which we search the maximal relative speed in deg."'''
+
+Default: 30.0
+
+=== OPTIMAL_AIRSPEED_TIME_DELAY ===
+'''"The time delay to use when using the turn rate controller."'''
+
+Default: 2.0
+
+=== OPTIMAL_AIRSPEED_POWER_CURVE ===
+Default: 0.3415, -5.2863, 38.8209
+
+=== OPTIMAL_AIRSPEED_MIN_AIRSPEED ===
+Default: 10.5
+
+=== OPTIMAL_AIRSPEED_SATURATION_AIRSPEED ===
+Default: 25.0
+
+
+== IAS ==
+
+=== IAS_RHO ===
+'''"Air density."'''
+
+Default: 1.225
+
+=== IAS_MIN_AIRSPEED ===
+'''"Minimal raw airspeed below which we convert to zero indicated airspeed."'''
+
+Default: 1.5
+
+=== IAS_MIN_CALIBRATED_AIRSPEED ===
+'''"Minimal calibrated airspeed above which we use the pitot calibration. Beyond this speed we map linearly such as to intersect IAS_MIN_AIRSPEED."'''
+
+Default: 7.0
+
+=== IAS_CALIBRATION_GAIN_DEFAULT ===
+Default: (commented-out) 1.0
+
+
+== Barrel-Roll ==
+
+=== BR_ROLL_ANGLE_LIMIT_1 ===
+Default: 150.0
+
+=== BR_ROLL_ANGLE_LIMIT_2 ===
+Default: 120.0
+
+=== BR_ROLL_ANGLE_LIMIT_3 ===
+Default: 10.0
+
+=== BR_MIN_HEIGH_BARO ===
+Default: 50.0
+
+=== BR_MAX_TIME_SEC ===
+Default: 2.0
+
+=== BR_CMD_AILERON ===
+Default: 1.0
+
+=== PITCH_CMD_FILTER_CO_HZ ===
+Default: 1.0
+
+
+== Flight controller ==
+
+=== FC_LIMIT_ELEVATOR_OUTPUT ===
+Default: false
+
+=== FC_ENABLE_REVERSE_THRUST ===
+Default: true
+
+=== FC_ALTITUDE_MAX_VERTICAL_SPEED ===
+Default: 4.0
+
+=== FC_TURN_RATE_MAX_ROLL_ANGLE ===
+Default: 45.0
+
+=== FC_TURN_RATE_LIMITED_MAX_ROLL_ANGLE ===
+Default: 20.0
+
+=== FC_TURN_RATE_LANDING_MAX_ROLL_ANGLE ===
+Default: 45.0
+
+=== FC_TURN_RATE_GAIN ===
+Default: 0.6
+
+=== FC_MIN_THRUST ===
+Default: 0.0
+
+=== FC_MAX_THRUST ===
+Default: 1.0
+
+=== FC_PITCH_RATE_INS_APRIORI_GAIN ===
+Default: 0.4
+
+=== FC_REDUCED_MAX_ROLL_ANGLE ===
+Default: 30.0
+
+=== FC_ROLL_RATE_LIMITATION_PITCH_ANGLE_1 ===
+Default: 50.0
+
+=== FC_ROLL_RATE_LIMITATION_PITCH_ANGLE_2 ===
+Default: 80.0
+
+=== FC_HEIGHT_BARO_CONTROL_PID_APRIORI ===
+Default: 5.0
+
+=== FC_PITCH_OPTIMIZED_MIN ===
+Default: 10.0
+
+=== FC_PITCH_OPTIMIZED_GROUNDSPEED_LIMIT_1 ===
+Default: 6.0
+
+=== FC_PITCH_OPTIMIZED_GROUNDSPEED_LIMIT_2 ===
+Default: 9.0
+
+=== FC_PITCH_ANGLE_HEIGHT_BARO_LIMIT_1 ===
+Default: 20.0
+
+=== FC_PITCH_ANGLE_HEIGHT_BARO_LIMIT_2 ===
+Default: 50.0
+
+=== FC_PITCH_ANGLE_INV_CONTROL_PID_APRIORI ===
+Default: 0.6
+
+=== FC_HEIGHT_AGL_CONTROL_PID_APRIORI ===
+Default: 10.0
+
+=== FC_DEFAULT_PITCH_AIRSPEED_CONTROL_GOAL ===
+Default: 10.0
+
+=== FC_COEFF_AIRSPEED_GOAL_COMPLEMENT ===
+Default: 5.0
+
+=== FC_AIRSPEED_CONTROL_APRIORI_LIMIT_1 ===
+Default: 6.0
+
+=== FC_AIRSPEED_CONTROL_APRIORI_LIMIT_2 ===
+Default: 22.0
+
+=== FC_AIRSPEED_CONTROL_APRIORI_PITCH_COEFF_1 ===
+Default: 130.0
+
+=== FC_AIRSPEED_CONTROL_APRIORI_PITCH_COEFF_2 ===
+Default: 30.0
+
+=== FC_MINIMAL_GROUNDSPEED_COMMAND ===
+Default: 7.0
+
+=== FC_DEFAULT_THRUST_COMMAND_IF_GROUNDSPEED_INVALID ===
+Default: 0.5
+
+=== FC_MINIMAL_THRUST_COMMAND ===
+Default: 0.35
+
+=== FC_PITCH_TO_THRUST_CMD_OFFSET ===
+Default: -10.0
+
+=== FC_PITCH_TO_THRUST_CMD_COEFF ===
+Default: 0.0142857 '''"(1.0 / 70.0)"'''
+
+=== FC_MINIMAL_THRUST_CMD_THRESHOLD ===
+Default: 0.1
+
+=== FC_REVERSE_CHANGE_TIME_THRESHOLD ===
+Default: 1.5
+
+=== FC_REVERSE_CHANGE_CMD_THRESHOLD ===
+Default: 0.3
+
+=== FC_ALTITUDE_MDF_DMAX_1 ===
+Default: FC_ALTITUDE_MAX_VERTICAL_SPEED
+
+=== FC_ALTITUDE_MDF_DMAX_2 ===
+Default: 1.0
+
+=== FC_ALTITUDE_MDF_UPPER_BOUND ===
+Default: 8.0
+
+=== FC_ALTITUDE_MDF_LOWER_BOUND ===
+Default: -3.0
+
+=== FC_ALTITUDE_MDF_CONFIG_TIME ===
+Default: 5.0
+
+=== FC_TURN_RATE_MDF_DMAX_1 ===
+Default: 80.0
+
+=== FC_TURN_RATE_MDF_DMAX_2 ===
+Default: 0.0
+
+=== FC_THRUST_LPF_TAU ===
+Default: 0.2
+
+=== FC_THRUST_CMD_LPF_TAU ===
+Default: 0.3
+
+=== FC_TURN_RATE_CONTROL_PID_KP ===
+Default: 1.0
+
+=== FC_TURN_RATE_CONTROL_PID_OUTPUT_MIN ===
+Default: -45.0
+
+=== FC_TURN_RATE_CONTROL_PID_OUTPUT_MAX ===
+Default: 45.0
+
+=== FC_ROLL_ANGLE_CONTROL_PID_KP ===
+Default: 0.016
+
+=== FC_ROLL_ANGLE_CONTROL_PID_KD ===
+Default: 0.0
+
+=== FC_ROLL_ANGLE_CONTROL_PID_KI ===
+Default: 0.012
+
+=== FC_ROLL_ANGLE_CONTROL_PID_AWR ===
+Default: 25.0
+
+=== FC_ROLL_ANGLE_CONTROL_PID_LPF_CO ===
+Default: 0.1
+
+=== FC_ROLL_ANGLE_CONTROL_PID_OUTPUT_MIN ===
+Default: -1.0
+
+=== FC_ROLL_ANGLE_CONTROL_PID_OUTPUT_MAX ===
+Default: 1.0
+
+=== FC_ANTI_TORQUE_CONTROL_PID_KP ===
+Default: -0.001
+
+=== FC_ANTI_TORQUE_CONTROL_PID_KD ===
+Default: 0.
+
+=== FC_ANTI_TORQUE_CONTROL_PID_KI ===
+Default: -0.03
+
+=== FC_ANTI_TORQUE_CONTROL_PID_AWR ===
+Default: 0.
+
+=== FC_ANTI_TORQUE_CONTROL_PID_LPF_CO ===
+Default: 0.005
+
+=== FC_ANTI_TORQUE_CONTROL_PID_OUTPUT_MIN ===
+Default: -0.2
+
+=== FC_ANTI_TORQUE_CONTROL_PID_OUTPUT_MAX ===
+Default: 0.005
+
+=== FC_YAW_RATE_CONTROL_PID_KP ===
+Default: 0.001
+
+=== FC_YAW_RATE_CONTROL_PID_KD ===
+Default: 0.
+
+=== FC_YAW_RATE_CONTROL_PID_KI ===
+Default: 0.
+
+=== FC_YAW_RATE_CONTROL_PID_AWR ===
+Default: 0.
+
+=== FC_YAW_RATE_CONTROL_PID_LPF_CO ===
+Default: 0.1
+
+=== FC_YAW_RATE_CONTROL_PID_OUTPUT_MIN ===
+Default: -0.2
+
+=== FC_YAW_RATE_CONTROL_PID_OUTPUT_MAX ===
+Default: 0.2
+
+=== FC_HEIGHT_BARO_CONTROL_PID_KP ===
+Default: 1.5
+
+=== FC_HEIGHT_BARO_CONTROL_PID_KD ===
+Default: 4.0
+
+=== FC_HEIGHT_BARO_CONTROL_PID_KI ===
+Default: 0.1
+
+=== FC_HEIGHT_BARO_CONTROL_PID_AWR ===
+Default: 25.0
+
+=== FC_HEIGHT_BARO_CONTROL_PID_LPF_CO ===
+Default: 0.5
+
+=== FC_HEIGHT_BARO_CONTROL_PID_OUTPUT_MIN ===
+Default: -15.0
+
+=== FC_HEIGHT_BARO_CONTROL_PID_OUTPUT_MAX ===
+Default: 35.0
+
+=== FC_PITCH_AIRSPEED_CONTROL_PID_KP ===
+Default: -3.0
+
+=== FC_PITCH_AIRSPEED_CONTROL_PID_KD ===
+Default: 0.0
+
+=== FC_PITCH_AIRSPEED_CONTROL_PID_KI ===
+Default: -3.0
+
+=== FC_PITCH_AIRSPEED_CONTROL_PID_AWR ===
+Default: 5.0
+
+=== FC_PITCH_AIRSPEED_CONTROL_PID_LPF_CO ===
+Default: 0.1
+
+=== FC_PITCH_AIRSPEED_CONTROL_PID_OUTPUT_MIN ===
+Default: 0.0
+
+=== FC_PITCH_AIRSPEED_CONTROL_PID_OUTPUT_MAX ===
+Default: 10.0
+
+=== FC_PITCH_ANGLE_CONTROL_PID_KP ===
+Default: 0.02
+
+=== FC_PITCH_ANGLE_CONTROL_PID_KD ===
+Default: 0.0
+
+=== FC_PITCH_ANGLE_CONTROL_PID_KI ===
+Default: 0.02
+
+=== FC_PITCH_ANGLE_CONTROL_PID_AWR ===
+Default: 25.0
+
+=== FC_PITCH_ANGLE_CONTROL_PID_KP2 ===
+Default: 0.02
+
+=== FC_PITCH_ANGLE_CONTROL_PID_KD2 ===
+Default: 0.0
+
+=== FC_PITCH_ANGLE_CONTROL_PID_KI2 ===
+Default: 0.02
+
+=== FC_PITCH_ANGLE_CONTROL_PID_AWR2 ===
+Default: 25.0
+
+=== FC_PITCH_ANGLE_CONTROL_PID_LPF_CO ===
+Default: 0.1
+
+=== FC_PITCH_ANGLE_CONTROL_PID_OUTPUT_MIN ===
+Default: -1.0
+
+=== FC_PITCH_ANGLE_CONTROL_PID_OUTPUT_MAX ===
+Default: 1.0
+
+=== FC_HEIGHT_AGL_CONTROL_PID_KP ===
+Default: 5.0
+
+=== FC_HEIGHT_AGL_CONTROL_PID_KD ===
+Default: 5.0
+
+=== FC_HEIGHT_AGL_CONTROL_PID_KI ===
+Default: 0.4
+
+=== FC_HEIGHT_AGL_CONTROL_PID_AWR ===
+Default: 30.0
+
+=== FC_HEIGHT_AGL_CONTROL_PID_LPF_CO ===
+Default: 0.5
+
+=== FC_HEIGHT_AGL_CONTROL_PID_OUTPUT_MIN ===
+Default: -40.0
+
+=== FC_HEIGHT_AGL_CONTROL_PID_OUTPUT_MAX ===
+Default: 30.0
+
+=== FC_AIRSPEED_CONTROL_PID_KP ===
+Default: 0.1
+
+=== FC_AIRSPEED_CONTROL_PID_KI ===
+Default: 0.05
+
+=== FC_AIRSPEED_CONTROL_PID_AWR ===
+Default: 5.0
+
+=== FC_AIRSPEED_CONTROL_PID_OUTPUT_MIN ===
+Default: 0.0
+
+=== FC_AIRSPEED_CONTROL_PID_OUTPUT_MAX ===
+Default: 1.0
+
+=== FC_AIRSPEED_CONTROL_INTEG_INIT_VALUE ===
+Default: 1.0
+
+=== FC_GROUNDSPEED_CONTROL_PID_KP ===
+Default: 0.1
+
+=== FC_GROUNDSPEED_CONTROL_PID_KI ===
+Default: 0.05
+
+=== FC_GROUNDSPEED_CONTROL_PID_AWR ===
+Default: 5.0
+
+=== FC_GROUNDSPEED_CONTROL_PID_OUTPUT_MIN ===
+Default: 0.0
+
+=== FC_GROUNDSPEED_CONTROL_PID_OUTPUT_MAX ===
+Default: 1.0
+
+=== FC_REVERSE_AIRSPEED_CONTROL_PID_KP ===
+Default: 0.2
+
+=== FC_REVERSE_AIRSPEED_CONTROL_PID_KI ===
+Default: 0.01
+
+=== FC_REVERSE_AIRSPEED_CONTROL_PID_AWR ===
+Default: 15.0
+
+=== FC_REVERSE_AIRSPEED_CONTROL_PID_OUTPUT_MIN ===
+Default: -1.0
+
+=== FC_REVERSE_AIRSPEED_CONTROL_PID_OUTPUT_MAX ===
+Default: 1.0
+
+=== FC_SERVO_AILERON_SATURATION_MIN ===
+Default: -1.0
+
+=== FC_SERVO_AILERON_SATURATION_MAX ===
+Default: 1.0
+
+=== FC_LIMITED_SERVO_ELEVATOR_SATURATION_MIN ===
+Default: -0.25
+
+=== FC_LIMITED_SERVO_ELEVATOR_SATURATION_MAX ===
+Default: 0.25
+
+=== FC_SERVO_ELEVATOR_SATURATION_MIN ===
+Default: -1.0
+
+=== FC_SERVO_ELEVATOR_SATURATION_MAX ===
+Default: 1.0
+
+=== FC_SERVO_THRUST_ENABLE_REVERSE_SATURATION_MIN ===
+Default: -1.0
+
+=== FC_SERVO_THRUST_ENABLE_REVERSE_SATURATION_MAX ===
+Default: 1.0
+
+=== FC_THRUST_SATURATION_MIN ===
+Default: -1.0
+
+=== FC_THRUST_SATURATION_MAX ===
+Default: 1.0
+
+=== FC_MAX_PITCH_RATE_A_PRIORI ===
+Default: 0.5
+
+=== FC_TURN_RATE_OFFSET_AIRSPEED ===
+Default: 6.0
+
+=== FC_TURN_RATE_OFFSET_GROUNDSPEED ===
+Default: 4.0
+
+=== FC_THRUST_FILTER_CO_HZ ===
+Default: 5.0
+
+=== FC_PITCH_EASY_SATURATION_MIN ===
+Default: -30.0
+
+=== FC_PITCH_EASY_SATURATION_MAX ===
+Default: 30.0
+
+
+== USER CONFIG ==
+
+=== USER_CONFIG_MAX_ALTITUDE ===
+Default: 150.0
+
+=== USER_CONFIG_MIN_ALTITUDE ===
+Default: 5.0
+
+=== USER_CONFIG_MAX_DISTANCE ===
+Default: 2000.0
+
+=== USER_CONFIG_NO_FLY_OVER_MAX_DISTANCE ===
+Default: true
+
+=== WPT_CIRCLE_CLOCKWISE ===
+Default: 0
+
+Define used in USER_CONFIG_HOLD_WAYPOINT_TURN_DIRECTION.
+
+=== WPT_CIRCLE_COUNTER_CLOCKWISE ===
+Default: 1
+
+Define used in USER_CONFIG_HOLD_WAYPOINT_TURN_DIRECTION.
+
+=== USER_CONFIG_HOLD_WAYPOINT_TURN_DIRECTION ===
+Default: WPT_CIRCLE_CLOCKWISE
+
+=== USER_CONFIG_HOLD_WAYPOINT_HEIGHT ===
+Default: 50.0
+
+=== PITCH_MODE_NORMAL ===
+Default: 0
+
+=== PITCH_MODE_INVERTED ===
+Default: 1
+
+=== USER_CONFIG_PITCH_MODE_INVERTED ===
+Default: PITCH_MODE_NORMAL
+
+=== FLAT_VIDEO_STAB_MODE ===
+Default: 0
+
+Define used in USER_CONFIG_VIDEO_STABILIZATION_MODE.
+
+=== PARTIAL_FLAT_VIDEO_STAB_MODE ===
+Default: 1
+
+Define used in USER_CONFIG_VIDEO_STABILIZATION_MODE.
+
+=== FILT_VIDEO_STAB_MODE ===
+Default: 2
+
+Define used in USER_CONFIG_VIDEO_STABILIZATION_MODE.
+
+=== USER_CONFIG_VIDEO_STABILIZATION_MODE ===
+Default: PARTIAL_FLAT_VIDEO_STAB_MODE
+
+=== RETURN_HOME_TYPE_TAKEOFF ===
+Default: 0
+
+=== RETURN_HOME_TYPE_PILOT ===
+Default: 1
+
+=== USER_CONFIG_RETURN_HOME_TYPE ===
+Default: RETURN_HOME_TYPE_TAKEOFF
+
+=== USER_CONFIG_PREFERRED_RETURN_HOME_TYPE ===
+Default: RETURN_HOME_TYPE_TAKEOFF
+
+=== USER_CONFIG_RETURN_HOME_DELAY ===
+Default: 10.0
