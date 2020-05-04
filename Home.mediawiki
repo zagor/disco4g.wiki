@@ -1,11 +1,13 @@
+These are all the parameters of /etc/parmeters.conf, with original ''Parrot comments'' and community comments/explainations where available.
+
 __TOC__
+
+== Global ==
 
 === M_PI_4 ===
 Default: 0.7853981633974483
 
 π / 4
-
-== Global ==
 
 === GLOBAL_FMS_FREQ ===
 Default: 200.0
@@ -48,7 +50,8 @@ Default: 2
 === RC_MODE ===
 Default: RADIO_MODE_AUTO
 
-== BATTERY ==
+
+== Battery ==
 
 === BATTERY_FILTER_CO_HZ ===
 Default: 1.0
@@ -71,6 +74,7 @@ Default: 9.5, 11.04, 11.11, 11.21, 11.3, 11.4, 11.6, 11.9, 12.02, 12.11, 12.19, 
 === BATTERY_PERCENTAGE_TABLE_PERCENTAGE ===
 Default: 0, 5, 10, 15, 25, 45, 55, 79, 84, 88, 91, 94, 96, 98, 100
 
+
 == Acceleration ==
 
 === IMU_FILTER_ACC_CO_HZ ===
@@ -86,6 +90,7 @@ Default: 10.1
 '''"The actual value of accHorizontalityTest will be ACC_HORIZONTALITY_TEST * DEG_TO_RAD * GRAVITY"'''
 
 Default: 30.0
+
 
 == IMU ==
 
@@ -105,14 +110,13 @@ Default: true
 Default: true
 
 === IMU_CONSECUTIVE_STABLE_DETECTION_THRESHOLD ===
-'''"0.5 * GLOBAL_FMS_FREQ"'''
-
-Default: 100
+Default: 100 '''(0.5 * GLOBAL_FMS_FREQ)'''
 
 === IMU_GYRO_STABLE_THRESHOLD ===
 Default: 0.03
 
-== PITOT ==
+
+== Pitot ==
 
 === PITOT_FILTER_AIR_ACCELERATION_CO_HZ ===
 Default: 0.8
@@ -129,6 +133,7 @@ Default: 22.9274
 === PITOT_FILTER_DYN_PRESSURE_CO_HZ ===
 Default: 10.0
 
+
 == PRESSURE ==
 
 === BARO_FILTER_CO_HZ ===
@@ -137,7 +142,8 @@ Default: 0.6
 === BARO_GLITCH_LIMITER ===
 Default: 100.0
 
-== ULTRA-SOUND ==
+
+== Ultrasound ==
 
 === US_TRANSIT_LOW_TO_HIGH ===
 Default: 1.5
@@ -175,12 +181,14 @@ Default: 32
 === US_CMD ===
 Default: ULTRASOUND_CMD_SET_MODE
 
-== ALTIMETER ==
+
+== Altimeter ==
 
 === ALTI_FILTER_CO_HZ ===
 Default: 0.15
 
-== HEADING MAGNETOMETER ==
+
+== Heading magnetometer ==
 
 === HEADING_FILTER_CO_HZ ===
 Default: 5.5
@@ -192,33 +200,23 @@ Default: -2.0
 Default: 64.0
 
 === NOISE_MAGNETO_MEASUREMENT ===
-'''"mG"'''
-
-Default: 20.0
+Default: 20.0 '''"mG"'''
 
 === NOISE_PROCESS_MAG ===
-'''"mG"'''
-
-Default: 0.1
+Default: 0.1 '''"mG"'''
 
 === NOISE_PROCESS_MAG_BIAS ===
-'''"mG"'''
-
-Default: 0.00001
+Default: 0.00001 '''"mG"'''
 
 === MAGNETO_ESTIMATOR_INIT_COV ===
-'''"mG"'''
-
-Default: 100.0
+Default: 100.0 '''"mG"'''
 
 === THRESHOLD_MAG_BIAS_COV ===
-'''"mG"'''
-
-Default: 0.6
-
+Default: 0.6 '''"mG"'''
 
 === THRESHOLD_MAG_MEASUREMENT_COV ===
-Default: 0.1 mG
+Default: 0.1 '''"mG"'''
+
 
 == GPS ==
 
@@ -231,7 +229,8 @@ Default: 10
 === COURSE_GPS_FILTER_CO_HZ ===
 Default: 5.0
 
-==  WORKING-AREA ==
+
+== WORKING-AREA ==
 '''"The distance beyond the security distance at which the plane starts to land.'''"
 
 === WORKING_AREA_RADIUS_MARGIN ===
@@ -243,7 +242,8 @@ Default: 150.0
 === WORKING_AREA_CEILING_MARGIN ===
 Default: 10.0
 
-== PREFLIGHT ==
+
+== Preflight ==
 
 === PREFLIGHT_BATTERY_LOW_LEVEL ===
 Default: 10
@@ -278,7 +278,8 @@ Default: 0.8
 === PREFLIGHT_CONVENIENT_GPS_SAT_NB ===
 Default: 7
 
-== SHAKE ==
+
+== Shake ==
 
 === SHAKE_ACC_THRESHOLD ===
 Default: 70.0
@@ -301,7 +302,8 @@ Default: 6
 === SHAKE_ACC_FILTER_CO_HZ ===
 Default: 1.6
 
-== FLYING-LANDED ==
+
+== Flying/Landed ==
 
 === FL_VERTICAL_SPEED_BARO_THRESHOLD ===
 Default: 2.0
@@ -318,7 +320,8 @@ Default: 0.8
 === FL_TIME_SINCE_LANDED_THRESHOLD ===
 Default: 0.5
 
-== TAKE-OFF ==
+
+== Take-off ==
 
 === TAKEOFF_USER_PITCH_MIN ===
 Default: 15.0
@@ -390,7 +393,7 @@ Default: 1000
 Default: 3.0
 
 
-== START WAYPOINT ==
+== Start waypoint ==
 
 === START_MISSION_AFTER_TAKEOFF ===
 Default: true
@@ -407,7 +410,7 @@ Default: 30.0
 Default: 50.0
 
 
-== NORMAL_FLIGHT ==
+== Normal flight ==
 
 === NORMAL_LANDING_SPEED ===
 Default: 9.5
@@ -422,7 +425,7 @@ Default: 20.0
 Default: 10.0
 
 
-== NAV ==
+== Navigation ==
 
 === NAV_DEFAULT_K_COURSE ===
 Default: 0.5
@@ -537,20 +540,28 @@ Default: 50.0
 === MISSION_END_BEHAVIOR_GO_HOME ===
 Default: 0
 
+Constant used in MISSION_END_BEHAVIOR_GO_LANDING.
+
 === MISSION_END_BEHAVIOR_LOOP ===
 Default: 1
+
+Constant used in MISSION_END_BEHAVIOR_GO_LANDING.
 
 === MISSION_END_BEHAVIOR_GO_START ===
 Default: 2
 
+Constant used in MISSION_END_BEHAVIOR_GO_LANDING.
+
 === MISSION_END_BEHAVIOR_GO_LANDING ===
 Default: 3
+
+Constant used in MISSION_END_BEHAVIOR_GO_LANDING.
 
 === MISSION_END_BEHAVIOR ===
 Default: MISSION_END_BEHAVIOR_GO_LANDING
 
 
-== HOME ==
+== Home ==
 
 === HOME_WAYPOINT_AIRSPEED ===
 '''"Default airspeed for the home waypoint."'''
@@ -568,7 +579,7 @@ Default: NAV_DEFAULT_ALTITUDE
 Default: NAV_DEFAULT_RADIUS
 
 
-== LANDING ==
+== Landing ==
 
 === LANDING_WAYPOINT_AIRSPEED ===
 '''"Default airspeed for the landing waypoint."'''
@@ -588,14 +599,18 @@ Default: NAV_DEFAULT_RADIUS
 === LANDING_TYPE_CIRCLE ===
 Default: 0
 
+Constant used in LANDING_TYPE.
+
 === LANDING_TYPE_LINEAR ===
 Default: 1
+
+Constant used in LANDING_TYPE.
 
 === LANDING_TYPE ===
 Default: LANDING_TYPE_CIRCLE
 
 
-== CIRCLE_LANDING ==
+== Circular landing ==
 
 === CLDG_DEFAULT_LANDING_RADIUS ===
 '''"The default radius for the landing."'''
@@ -652,11 +667,9 @@ Default: 10.0
 Default: 540.0
 
 
-== LINEAR_LANDING ==
+== Lineral landing ==
 
 === LLDG_TERRAIN_HEIGHT_FILTER_CO_HZ ===
-'''"The default radius for the landing."'''
-
 Default: 1.6
 
 === LLDG_DESCENT_PID_CO_HZ ===
@@ -698,7 +711,7 @@ Default: 2.0
 Default: 10.5
 
 
-== FAST_LANDING ==
+== Fast landing ==
 
 === FLDG_DESCENT_MIN_GROUNDSPEED ===
 Default: 5.0
@@ -751,37 +764,33 @@ Default: -0.3
 === FLDG_FINAL_PITCH ===
 Default: 10.0
 
-
-== The possible reference point for the altitude. ==
-
 === PARAM_ALTITUDE_ABOVE_TAKE_OFF ===
 '''"Altitude above take-off point."'''
 
 Default: 0
 
-Constant definition used in LLDG_INIT_LANDING_ALTITUDE_REF
+Constant used in LLDG_INIT_LANDING_ALTITUDE_REF
 
 === PARAM_ALTITUDE_WGS84 ===
 '''"Altitude above WGS-84 elipsoid."'''
 
 Default: 1
 
-Constant definition used in LLDG_INIT_LANDING_ALTITUDE_REF
-
+Constant used in LLDG_INIT_LANDING_ALTITUDE_REF
 
 === PARAM_ALTITUDE_AMSL ===
 '''"Altitude above mean sea level."'''
 
 Default: 2
 
-Constant definition used in LLDG_INIT_LANDING_ALTITUDE_REF
+Constant used in LLDG_INIT_LANDING_ALTITUDE_REF
 
 === PARAM_ALTITUDE_AGL ===
 '''" Altitude above ground level."'''
 
 Default: 3
 
-Constant definition used in LLDG_INIT_LANDING_ALTITUDE_REF
+Constant used in LLDG_INIT_LANDING_ALTITUDE_REF
 
 === LLDG_INIT_LANDING_ALTITUDE_REF ===
 Default: PARAM_ALTITUDE_ABOVE_TAKE_OFF
@@ -808,7 +817,7 @@ Default: 90.0
 Default: 90.0
 
 
-== LANDING_SLOPE ==
+== Landing slope ==
 
 === LDGS_TOUCHDOWN_SLOPE ===
 '''"The expected slope during touch-down."'''
@@ -962,7 +971,7 @@ Default: 0.5
 Default: 40.0
 
 
-== EMERGENCY_FLARE ==
+== Emergency flare ==
 
 === EF_HEIGHT ===
 Default: 5.0
@@ -983,7 +992,7 @@ Default: 8.0
 Default: 20.0
 
 
-== GROUND_AVOIDANCE ==
+== Ground avoidance ==
 
 === GA_WARNING_NB_THRESHOLD ===
 '''"The number of loops before triggering a warning.  This value make an hysteresis to avoid switching too often."'''
@@ -1013,7 +1022,7 @@ Default: 30.0
 Default: 30.0
 
 
-== FAST_CLIMB ==
+== Fast climb ==
 
 === FASTC_MAX_NUMBER_OF_ROTATIONS ===
 Default: 5.0
@@ -1031,7 +1040,7 @@ Default: 30.0
 Default: 30.0
 
 
-== FAST_DESCENT ==
+== Fast descent ==
 
 === FASTD_EXIT_HEIGHT_STEP ===
 Default: 30.0
@@ -1040,7 +1049,7 @@ Default: 30.0
 Default: 30.0
 
 
-== HOLD ==
+== Hold ==
 
 === HOLD_WAYPOINT_RADIUS ===
 Default: 30.0
@@ -1058,7 +1067,7 @@ Default: WPT_CIRCLE_CLOCKWISE
 Default: true
 
 
-== SAFETY ==
+== Safety ==
 
 === SAFETY_GROUND_PROXIMITY_CHECK_ENABLED ===
 Default: true
@@ -1122,7 +1131,7 @@ Default: 1.0
 Default: 1.0
 
 
-== CRITICAL-ACTION ==
+== Critical action ==
 
 === CA_GPS_GOAL_AIRSPEED ===
 Default: 10.0
@@ -1131,7 +1140,7 @@ Default: 10.0
 Default: -30.0
 
 
-== EASY-MANUAL ==
+== Easy manual mode ==
 
 === EASY_INIT_LAST_HEIGHT ===
 Default: 50.0
@@ -1158,7 +1167,7 @@ Default: 0.09
 Default: 0.1
 
 
-== Fly-by-Wire ==
+== Fly-by-Wire mode ==
 
 === EASY_FBY_INIT_CMD_PITCH ===
 Default: 0.0
@@ -1185,7 +1194,7 @@ Default: 30.0
 Default: 60.0
 
 
-== Full ==
+== Full manual mode ==
 
 === EASY_FULL_VSPEED_GAIN ===
 Default: 15.0
@@ -1194,7 +1203,7 @@ Default: 15.0
 Default: 45.0
 
 
-== Semi auto ==
+== Semi auto mode ==
 
 === EASY_SEMI_MAX_DELTA_HEIGHT ===
 Default: 10.0
@@ -1303,7 +1312,7 @@ Default: 7.0
 Default: (commented-out) 1.0
 
 
-== Barrel-Roll ==
+== Barrel roll ==
 
 === BR_ROLL_ANGLE_LIMIT_1 ===
 Default: 150.0
@@ -1726,7 +1735,7 @@ Default: -30.0
 Default: 30.0
 
 
-== USER CONFIG ==
+== User configuration ==
 
 === USER_CONFIG_MAX_ALTITUDE ===
 Default: 150.0
@@ -1759,8 +1768,12 @@ Default: 50.0
 === PITCH_MODE_NORMAL ===
 Default: 0
 
+Constant used in USER_CONFIG_PITCH_MODE_INVERTED.
+
 === PITCH_MODE_INVERTED ===
 Default: 1
+
+Constant used in USER_CONFIG_PITCH_MODE_INVERTED.
 
 === USER_CONFIG_PITCH_MODE_INVERTED ===
 Default: PITCH_MODE_NORMAL
@@ -1768,17 +1781,17 @@ Default: PITCH_MODE_NORMAL
 === FLAT_VIDEO_STAB_MODE ===
 Default: 0
 
-Define used in USER_CONFIG_VIDEO_STABILIZATION_MODE.
+Constant used in USER_CONFIG_VIDEO_STABILIZATION_MODE.
 
 === PARTIAL_FLAT_VIDEO_STAB_MODE ===
 Default: 1
 
-Define used in USER_CONFIG_VIDEO_STABILIZATION_MODE.
+Constant used in USER_CONFIG_VIDEO_STABILIZATION_MODE.
 
 === FILT_VIDEO_STAB_MODE ===
 Default: 2
 
-Define used in USER_CONFIG_VIDEO_STABILIZATION_MODE.
+Constant used in USER_CONFIG_VIDEO_STABILIZATION_MODE.
 
 === USER_CONFIG_VIDEO_STABILIZATION_MODE ===
 Default: PARTIAL_FLAT_VIDEO_STAB_MODE
@@ -1786,8 +1799,12 @@ Default: PARTIAL_FLAT_VIDEO_STAB_MODE
 === RETURN_HOME_TYPE_TAKEOFF ===
 Default: 0
 
+Constant used in USER_CONFIG_RETURN_HOME_TYPE.
+
 === RETURN_HOME_TYPE_PILOT ===
 Default: 1
+
+Constant used in USER_CONFIG_RETURN_HOME_TYPE.
 
 === USER_CONFIG_RETURN_HOME_TYPE ===
 Default: RETURN_HOME_TYPE_TAKEOFF
